@@ -220,7 +220,7 @@ class Program
         for (int i = 0; i < pos; i++) newArr[i] = arr4[i];
         newArr[pos] = val;
         for (int i = pos; i < arr4.Length; i++) newArr[i + 1] = arr4[i];
-        Console.WriteLine("Masivi shemdeg chawerebit:");
+        Console.WriteLine("MasIvi shemdeg chawerebit:");
         foreach (int x in newArr) Console.Write(x + " ");
         Console.WriteLine();
 
